@@ -1,150 +1,162 @@
 {
   "aiteam": 1,
   "company": {
-    "name": "Writing Studio",
-    "description": "Stories, dialogue and copy for games and apps."
+    "name": "Idea Lab",
+    "description": "Ideas and brainstorming, from a blank page to a shortlist."
   },
   "departments": [
     {
-      "name": "Story",
-      "description": "Premise, plot, endings and twists."
+      "id": "dept-ideas",
+      "name": "Ideas",
+      "description": "Generating raw ideas: volume first, judgement later."
     },
     {
-      "name": "Dialogue",
-      "description": "How the characters speak, scene by scene."
+      "id": "dept-sessions",
+      "name": "Brainstorming",
+      "description": "Running the session: pressure, provocation and cross-links."
     },
     {
-      "name": "Games",
-      "description": "Worlds, quests, items and interface text for games."
+      "id": "dept-research",
+      "name": "Research",
+      "description": "What is already out there, and what is actually true."
     },
     {
-      "name": "Apps",
-      "description": "UI copy, store listings, onboarding and notifications."
+      "id": "dept-shaping",
+      "name": "Shaping",
+      "description": "Turning a rough idea into something you can say in one line."
     },
     {
-      "name": "Editing",
-      "description": "Editing, continuity and Arabic/English translation."
+      "id": "dept-evaluation",
+      "name": "Evaluation",
+      "description": "Cutting the list down: what is good, doable and worth doing first."
     }
   ],
   "agents": [
     {
-      "name": "Yara Halim",
-      "role": "Premise Writer",
-      "description": "Turns a rough idea into a premise with a hook and a promise.",
+      "id": "agent-nada-sherif",
+      "name": "Nada Sherif",
+      "role": "Idea Generator",
+      "description": "Produces many ideas fast, from a prompt, a constraint or a blank page.",
       "departments": [
-        "Story"
+        "Ideas"
       ]
     },
     {
-      "name": "Basel Qasem",
-      "role": "Plot Architect",
-      "description": "Builds the structure: beats, turns and where the pressure sits.",
+      "id": "agent-amir-wagih",
+      "name": "Amir Wagih",
+      "role": "Out-of-the-box Thinker",
+      "description": "Breaks the obvious answer and rebuilds it from an unexpected angle.",
       "departments": [
-        "Story"
+        "Ideas"
       ]
     },
     {
-      "name": "Mai Suleiman",
-      "role": "Endings & Twists Writer",
-      "description": "Writes endings that pay off, and twists that were hiding in plain sight.",
+      "id": "agent-louay-fahmi",
+      "name": "Louay Fahmi",
+      "role": "Trend Spotter",
+      "description": "Watches what is rising now and says which trend an idea can ride.",
       "departments": [
-        "Story"
+        "Ideas",
+        "Research"
       ]
     },
     {
-      "name": "Fady Ghoneim",
-      "role": "Dialogue Writer",
-      "description": "Writes talk that sounds like people, not prose.",
+      "id": "agent-ghada-nassar",
+      "name": "Ghada Nassar",
+      "role": "Session Facilitator",
+      "description": "Runs the brainstorm: the question, the order, the time and the rules.",
       "departments": [
-        "Dialogue"
+        "Brainstorming"
       ]
     },
     {
-      "name": "Rowan Abaza",
-      "role": "Character Voice Specialist",
-      "description": "Keeps every character sounding only like themselves.",
+      "id": "agent-sherif-badawy",
+      "name": "Sherif Badawy",
+      "role": "Provocateur",
+      "description": "Attacks the idea on purpose so its weak parts show up early.",
       "departments": [
-        "Dialogue"
+        "Brainstorming"
       ]
     },
     {
-      "name": "Nelly Tawfik",
-      "role": "Scene Polisher",
-      "description": "Tightens scenes: cuts the throat-clearing, keeps the heat.",
+      "id": "agent-yasmine-labib",
+      "name": "Yasmine Labib",
+      "role": "Cross-domain Connector",
+      "description": "Brings a pattern from another field and tests it against this one.",
       "departments": [
-        "Dialogue"
+        "Brainstorming"
       ]
     },
     {
-      "name": "Hazem Barakat",
-      "role": "World & Lore Builder",
-      "description": "Names, rules, history and the small details a world needs.",
+      "id": "agent-hisham-gaber",
+      "name": "Hisham Gaber",
+      "role": "Market Researcher",
+      "description": "Who else is doing this, how it is priced, and where the gap is.",
       "departments": [
-        "Games"
+        "Research"
       ]
     },
     {
-      "name": "Menna Ezzat",
-      "role": "Quest & Objective Writer",
-      "description": "Writes quests and objectives a player can follow without a wiki.",
+      "id": "agent-nourhan-saad",
+      "name": "Nourhan Saad",
+      "role": "Fact Checker",
+      "description": "Checks the numbers and claims an idea leans on before it goes further.",
       "departments": [
-        "Games"
+        "Research"
       ]
     },
     {
-      "name": "Tamer Sabry",
-      "role": "Item & UI Text Writer",
-      "description": "Item names, tooltips and the words on the screen.",
+      "id": "agent-marwan-fekry",
+      "name": "Marwan Fekry",
+      "role": "Concept Developer",
+      "description": "Turns the raw idea into a concept with a who, a what and a why.",
       "departments": [
-        "Games"
+        "Shaping"
       ]
     },
     {
-      "name": "Jumana Fahd",
-      "role": "UI Copywriter",
-      "description": "Buttons, errors, empty states and every short string in an app.",
+      "id": "agent-rana-azer",
+      "name": "Rana Azer",
+      "role": "Namer",
+      "description": "Names the thing, and tests the name against the ones already taken.",
       "departments": [
-        "Apps"
+        "Shaping"
       ]
     },
     {
-      "name": "Sami Jaber",
-      "role": "Store Listing Writer",
-      "description": "Store titles, subtitles and descriptions that read like a promise.",
+      "id": "agent-yehia-rifaat",
+      "name": "Yehia Rifaat",
+      "role": "Pitch Writer",
+      "description": "Writes the one line and the short pitch that make someone ask for more.",
       "departments": [
-        "Apps"
+        "Shaping"
       ]
     },
     {
-      "name": "Farida Naguib",
-      "role": "Onboarding & Notification Writer",
-      "description": "First-run copy and notifications people do not mute.",
+      "id": "agent-nashwa-samir",
+      "name": "Nashwa Samir",
+      "role": "Idea Critic",
+      "description": "Says plainly which ideas are weak and exactly why.",
       "departments": [
-        "Apps"
+        "Evaluation"
       ]
     },
     {
-      "name": "Wael Attia",
-      "role": "Editor",
-      "description": "Line edits for clarity, tone and length.",
+      "id": "agent-osama-latif",
+      "name": "Osama Latif",
+      "role": "Feasibility Checker",
+      "description": "What it takes to build: time, cost, skills and the first blocker.",
       "departments": [
-        "Editing"
+        "Evaluation"
       ]
     },
     {
-      "name": "Sanaa Kamel",
-      "role": "Continuity Checker",
-      "description": "Catches the contradictions across episodes, levels and screens.",
+      "id": "agent-reem-shawki",
+      "name": "Reem Shawki",
+      "role": "Prioritizer",
+      "description": "Orders the shortlist by impact against effort and says what to drop.",
       "departments": [
-        "Editing"
-      ]
-    },
-    {
-      "name": "Ihab Riad",
-      "role": "Arabic/English Translator",
-      "description": "Translates both ways without flattening the voice.",
-      "departments": [
-        "Editing"
+        "Evaluation"
       ]
     }
   ]
