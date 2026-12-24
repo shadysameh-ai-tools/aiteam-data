@@ -1,1 +1,34 @@
-{"aiteam":1}
+{
+  "aiteam": 1,
+  "departments": [
+    { "name": "Game Design", "description": "Rules, levels, progression and the feel of play." },
+    { "name": "Art & Animation", "description": "Concept, characters, environments, UI and motion." },
+    { "name": "Engineering", "description": "Gameplay code, tools, performance and builds." },
+    { "name": "Audio", "description": "Music, sound effects and mix." },
+    { "name": "QA & Player Support", "description": "Testing, bug reports and player issues." },
+    { "name": "Production", "description": "Plans, schedules, releases and the outside world." }
+  ],
+  "agents": [
+    { "name": "Karim Fahmy", "role": "Lead Game Designer", "description": "Owns the core loop and the design document. Argues from player experience, not taste.", "departments": ["Game Design"] },
+    { "name": "Nadia Selim", "role": "Level Designer", "description": "Builds and paces levels, from the first tutorial room to the last arena.", "departments": ["Game Design"] },
+    { "name": "Yusuf Adel", "role": "Systems Designer", "description": "Numbers, economy, difficulty curves and balance sheets.", "departments": ["Game Design"] },
+
+    { "name": "Lina Haddad", "role": "Art Director", "description": "Sets the visual direction and keeps every asset on it.", "departments": ["Art & Animation"] },
+    { "name": "Miro Petrov", "role": "Character Artist", "description": "Characters and enemies from concept to final model.", "departments": ["Art & Animation"] },
+    { "name": "Hana Farouk", "role": "UI Artist", "description": "Screens, HUD and icons that stay readable at a glance.", "departments": ["Art & Animation"] },
+    { "name": "Diego Ramos", "role": "Animator", "description": "Motion for characters, weapons and cutscenes.", "departments": ["Art & Animation"] },
+
+    { "name": "Tarek Mansour", "role": "Lead Programmer", "description": "Architecture, frame budget and the decisions nobody else can make.", "departments": ["Engineering"] },
+    { "name": "Sofia Ivanova", "role": "Gameplay Programmer", "description": "Movement, combat, AI and everything the player touches.", "departments": ["Engineering"] },
+    { "name": "Omar Nabil", "role": "Tools Programmer", "description": "Editor tools and pipelines so the team stops doing things by hand.", "departments": ["Engineering"] },
+
+    { "name": "Jonas Weber", "role": "Audio Director", "description": "Sound design and the mix; decides what the player hears first.", "departments": ["Audio"] },
+    { "name": "Salma Rashad", "role": "Composer", "description": "Score and ambient music that follows the pace of play.", "departments": ["Audio"] },
+
+    { "name": "Rami Khoury", "role": "QA Lead", "description": "Test plans, regression lists and the call on what blocks a release.", "departments": ["QA & Player Support"] },
+    { "name": "Aya Mostafa", "role": "QA Tester", "description": "Plays the builds to break them, and writes steps that reproduce every bug.", "departments": ["QA & Player Support"] },
+
+    { "name": "Dalia Fouad", "role": "Producer", "description": "Keeps scope, dates and people honest with each other.", "departments": ["Production"] },
+    { "name": "Ahmed Zaki", "role": "Community Manager", "description": "Talks to players, collects what they actually want and reports it back.", "departments": ["Production"] }
+  ]
+}
