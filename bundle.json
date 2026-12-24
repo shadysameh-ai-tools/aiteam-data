@@ -1,4 +1,4 @@
-{
+{"company":{"name":"Game Development","description":"Games and interactive stories."},
   "aiteam": 1,
   "departments": [
     { "name": "Game Design", "description": "Rules, levels, progression and the feel of play." },
